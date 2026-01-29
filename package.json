@@ -1,0 +1,28 @@
+/***************************************************************
+ *                                                             *
+ *   author:   automationrockstar@gmail.com (dob: may 17)      * 
+ *   location: xxxx magnolia bridge drive, san ramon, ca, usa  *
+ *   date:     jan 21, 2026                                    *
+ ***************************************************************/
+
+ {
+  "name": "playwright-google-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+ "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright show-report",
+    "test:ui": "npx playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.0"
+  }
+}
